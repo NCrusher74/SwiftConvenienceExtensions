@@ -36,7 +36,7 @@ public extension NSImage {
     }
 }
 
-#elseif os(iOS)
+#elseif os(iOS) || os(tvOS) || os(visionOS)
 import UIKit
 public typealias NativeImage = UIImage
 public extension UIImage {
